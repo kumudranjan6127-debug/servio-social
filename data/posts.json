@@ -2111,6 +2111,50 @@
       "imagePrompt": "Minimalist modern digital illustration in clean blue and white tones showing a smooth stream of digital visitor icons flowing freely through an open gateway into an organized online storefront, clean typography, spacious layout. Premium 3D-rendered concept art with rich glassmorphism: translucent frosted-glass panels, layered transparency, soft blur, glossy reflections and inner glow, with real depth and dimensional studio lighting. Vibrant saturated gradients — electric blue (#1E4FFF) flowing into cyan, indigo, violet and magenta — over a clean soft-lit background with gentle bloom and a shallow depth of field. Floating glossy geometric shapes, frosted-glass cards, glowing orbs and abstract nodes and connectors that suggest sleek modern web technology and digital craft. Polished, high-detail, dimensional, energetic yet professional. NO TEXT, no words, no letters, no numbers, no readable labels or UI writing, no photorealistic human faces, no logos or brand marks, no watermarks.",
       "createdAtIso": "2026-11-24T01:47:30.723Z",
       "imageUrl": "https://res.cloudinary.com/rcdkca9i/image/upload/v1795484845/zgtfzscxywx8sgn03apq.jpg"
+    },
+    {
+      "date": "2026-12-07",
+      "topic": "Open Source",
+      "angle": "Why your website can quietly stop sending customer inquiries to your phone after a routine update, without showing any error message at all.",
+      "linkedin": {
+        "text": "A potential customer visits your clinic or salon website, fills out the contact form, and sees a polite message: \"Thank you! We will get back to you shortly.\" \n\nThey close the tab, expecting a call. But your phone never rings. \n\nYou assume business is just quiet this week. In reality, a routine background update broke the way your website sends alerts to your email or phone.\n\nHere is the tricky part: your website never shows an error. The customer thinks their enquiry went through, while the message sits completely stuck in the system. When website software or security settings get automatically updated, the hidden connection that pushes new messages to your inbox can quietly disconnect. Mail providers like Gmail then treat the message as junk and reject it without telling you.\n\nYou do not need to become a tech specialist to keep your business safe from lost leads. You just need a website built simply and looked after with care.\n\nTake a look at how we build dependable websites that protect your enquiries: https://servio-0.web.app?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-06-open-source",
+        "hashtags": [
+          "#SmallBusiness",
+          "#BusinessTips",
+          "#WebDesign",
+          "#Servio",
+          "#Entrepreneurship"
+        ],
+        "status": "scheduled",
+        "postId": "6b1514b66f7991d6c5243a40"
+      },
+      "instagram": {
+        "text": "Has this ever happened to your shop or studio?\n\nA customer fills out your inquiry form.\nThe screen shows a neat \"Thank You\" note.\nThe customer waits for your call.\n\nExcept you never received an email or text alert. 📵\n\nYou might think people simply stopped reaching out. But often, a routine automatic update happened overnight.\n\nThe form still records the name, but the alert system quietly broke in the background. No red warning signs. No error popups. Just silence.\n\nNew security rules from Gmail and other providers also quietly reject alerts if updates change how messages are forwarded.\n\nThat is how genuine paying customers slip away to competitors down the street.\n\nAt Servio, we build clean, dependable websites that keep your alerts working so you never miss an order or appointment.\n\nSee how simple website upkeep can be for your business — link in bio. ✨",
+        "hashtags": [
+          "#Servio",
+          "#SmallBusinessOwner",
+          "#LocalBusiness",
+          "#CafeOwner",
+          "#SalonOwner",
+          "#IndianStartups",
+          "#BusinessGrowth",
+          "#WebsiteCare",
+          "#EntrepreneurLife"
+        ],
+        "status": "scheduled",
+        "postId": "6b1514b88f3fff7d72ceb77b"
+      },
+      "twitter": {
+        "text": "Your website says 'Thank You' to customers, but the message never reaches your phone. Routine updates often break alerts quietly.\n\nSee how we build reliable websites: https://servio-0.web.app?utm_source=twitter&utm_medium=social&utm_campaign=2026-12-06-open-source #Servio",
+        "hashtags": [
+          "#Servio"
+        ],
+        "status": "scheduled",
+        "postId": "6b1514bb1835e1e9e92a04a3"
+      },
+      "imagePrompt": "A minimalist, high-contrast digital graphic in a deep blue and crisp white palette. A clean stylized smartphone displays an empty inbox alongside a subtle glowing notification badge, with elegant modern typography reading 'Never Miss An Inquiry'. Premium 3D-rendered concept art with rich glassmorphism: translucent frosted-glass panels, layered transparency, soft blur, glossy reflections and inner glow, with real depth and dimensional studio lighting. Vibrant saturated gradients — electric blue (#1E4FFF) flowing into cyan, indigo, violet and magenta — over a clean soft-lit background with gentle bloom and a shallow depth of field. Floating glossy geometric shapes, frosted-glass cards, glowing orbs and abstract nodes and connectors that suggest sleek modern web technology and digital craft. Polished, high-detail, dimensional, energetic yet professional. NO TEXT, no words, no letters, no numbers, no readable labels or UI writing, no photorealistic human faces, no logos or brand marks, no watermarks.",
+      "createdAtIso": "2026-12-06T07:54:35.280Z",
+      "imageUrl": "https://res.cloudinary.com/rcdkca9i/image/upload/v1796543669/a6mlthb2qbr888ol25b3.jpg"
     }
   ]
 }
