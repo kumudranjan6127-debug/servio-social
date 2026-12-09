@@ -2155,6 +2155,51 @@
       "imagePrompt": "A minimalist, high-contrast digital graphic in a deep blue and crisp white palette. A clean stylized smartphone displays an empty inbox alongside a subtle glowing notification badge, with elegant modern typography reading 'Never Miss An Inquiry'. Premium 3D-rendered concept art with rich glassmorphism: translucent frosted-glass panels, layered transparency, soft blur, glossy reflections and inner glow, with real depth and dimensional studio lighting. Vibrant saturated gradients — electric blue (#1E4FFF) flowing into cyan, indigo, violet and magenta — over a clean soft-lit background with gentle bloom and a shallow depth of field. Floating glossy geometric shapes, frosted-glass cards, glowing orbs and abstract nodes and connectors that suggest sleek modern web technology and digital craft. Polished, high-detail, dimensional, energetic yet professional. NO TEXT, no words, no letters, no numbers, no readable labels or UI writing, no photorealistic human faces, no logos or brand marks, no watermarks.",
       "createdAtIso": "2026-12-06T07:54:35.280Z",
       "imageUrl": "https://res.cloudinary.com/rcdkca9i/image/upload/v1796543669/a6mlthb2qbr888ol25b3.jpg"
+    },
+    {
+      "date": "2026-12-09",
+      "topic": "GitHub",
+      "angle": "What small business owners should know about GitHub before hiring a web agency",
+      "linkedin": {
+        "text": "What happens if you fall out with the person who built your website?\n\nToo many shop owners, clinic founders, and cafe managers find out the hard way: the agency built everything on their personal account, stopped replying, and held the website hostage.\n\nHere is a simple rule to protect yourself before you spend a single rupee: sign up for a free tool called GitHub using your business email, and make the agency work inside your space.\n\nThink of it as your digital safety vault. It holds every piece of work that makes your site run. Every change is saved with dates and names, so if something ever breaks, you can restore an older version in minutes. When the project wraps up or if you ever switch to a new team, you can revoke access with one click. You own your business assets, completely free.\n\nAt Servio, we ensure clients hold full ownership from day one. See how we build worry-free websites for local businesses: https://servio-0.web.app?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-09-github",
+        "hashtags": [
+          "#Servio",
+          "#SmallBusiness",
+          "#WebDesign",
+          "#BusinessTips",
+          "#Entrepreneurship"
+        ],
+        "status": "scheduled",
+        "postId": "6b18a73694ff621856251dc8"
+      },
+      "instagram": {
+        "text": "Imagine spending weeks planning a new website for your boutique or bakery, only to realize you do not actually own it.\n\nWhen you hire someone to build your site, they often save the building blocks in their own private accounts. If they go missing or you disagree later, you are left stranded with no keys to your digital front door.\n\nThere is an easy fix for this. Before work begins, create your own free account on GitHub under your business email. Invite your web team in as guests.\n\nIt works like a digital locker for your website:\n• You hold the master key\n• Every update is safely backed up with full history\n• If an update causes trouble, you can roll back right away\n• If you part ways, you easily remove their access\n\nNo costly upgrades needed. Just peace of mind.\n\nCurious how straightforward a proper website build should be? Check out our work via the link in bio.",
+        "hashtags": [
+          "#Servio",
+          "#SmallBusinessIndia",
+          "#ShopOwners",
+          "#WebDesignTips",
+          "#BoutiqueBusiness",
+          "#CafeOwners",
+          "#BusinessOwner",
+          "#DigitalAssets",
+          "#LocalBusiness"
+        ],
+        "status": "scheduled",
+        "postId": "6b18a7382c5eb5bf0d98c325"
+      },
+      "twitter": {
+        "text": "Hiring someone to build your website? Create a free GitHub account with your business email first, then invite them. You keep full ownership, backups of every change, and the power to remove access anytime. See honest builds: https://servio-0.web.app?utm_source=twitter&utm_medium=social&utm_campaign=2026-12-09-github #Servio #BusinessTips",
+        "hashtags": [
+          "#Servio",
+          "#BusinessTips"
+        ],
+        "status": "scheduled",
+        "postId": "6b18a73bee4647a4ea405d8f"
+      },
+      "imagePrompt": "Modern minimal graphic on a crisp white background with deep navy blue accents, featuring a sleek digital padlock icon next to a folder symbol, clean typography displaying the phrase 'Own Your Digital Assets', subtle startup aesthetic. Premium 3D-rendered concept art with rich glassmorphism: translucent frosted-glass panels, layered transparency, soft blur, glossy reflections and inner glow, with real depth and dimensional studio lighting. Vibrant saturated gradients — electric blue (#1E4FFF) flowing into cyan, indigo, violet and magenta — over a clean soft-lit background with gentle bloom and a shallow depth of field. Floating glossy geometric shapes, frosted-glass cards, glowing orbs and abstract nodes and connectors that suggest sleek modern web technology and digital craft. Polished, high-detail, dimensional, energetic yet professional. NO TEXT, no words, no letters, no numbers, no readable labels or UI writing, no photorealistic human faces, no logos or brand marks, no watermarks.",
+      "createdAtIso": "2026-12-09T00:56:27.224Z",
+      "imageUrl": "https://res.cloudinary.com/rcdkca9i/image/upload/v1796777781/cxaizv8khquh76z9fu1x.jpg"
     }
   ]
 }
